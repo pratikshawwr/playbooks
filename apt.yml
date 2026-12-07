@@ -1,0 +1,10 @@
+---
+- hosts: ubuntu-os
+  become: true
+
+  tasks:
+    - name: Install Git
+      apt:
+        name: git
+        state: present
+        update_cache: yes

@@ -1,0 +1,9 @@
+---
+- hosts: amazon_linux
+  become: true
+
+  tasks:
+    - name: Install Apache
+      yum:
+        name: httpd
+        state: present

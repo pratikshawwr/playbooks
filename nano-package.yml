@@ -1,0 +1,9 @@
+---
+- hosts: ubuntu_os
+  become: true
+
+  tasks:
+    - name: Install nginx package
+      package:
+        name: nginx
+        state: present
